@@ -1,0 +1,6 @@
+{
+  "name": "GoBilling Key",
+  "description": "Generator lisensi dan sistem validasi terhubung API MySQL untuk aplikasi GoBilling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
